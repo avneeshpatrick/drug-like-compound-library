@@ -1,0 +1,6 @@
+pandas
+rdkit
+matplotlib
+jupyter
+chembl_webresource_client
+pubchempy
