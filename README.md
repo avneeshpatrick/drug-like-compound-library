@@ -42,9 +42,9 @@ drug-like-compound-library/
 │   ├── cleaned_compounds.csv     # After standardisation and de-duplication
 │   ├── filtered_compounds.csv    # Compounds passing Lipinski filter, with descriptors
 │   └── final_library.sdf         # Final library in SDF format
-├── notebooks/
+├── notebook/
 │   └── compound_analysis.ipynb   # Full analysis notebook
-├── results/
+├── result/
 │   ├── molecular_properties.png  # Descriptor histograms
 │   ├── lipinski_analysis.png     # Lipinski violation counts
 │   └── compound_distribution.png # MW vs LogP scatter plot
@@ -85,9 +85,9 @@ drug-like-compound-library/
    ```bash
    pip install -r requirements.txt
    ```
-3. Open `notebooks/compound_analysis.ipynb` in Jupyter Notebook or Google Colab and run all cells in order.
+3. Open `notebook/compound_analysis.ipynb` in Jupyter Notebook or Google Colab and run all cells in order.
 
-## Results
+## result
 
 | Stage | Number of compounds |
 |-------|--------------------|
@@ -95,15 +95,15 @@ drug-like-compound-library/
 | After cleaning and de-duplication | 306  |
 | Passing Lipinski filter | 292 |
 
-![Molecular properties](results/molecular_properties.png)
-![Lipinski analysis](results/lipinski_analysis.png)
-![Compound distribution](results/compound_distribution.png)
+![Molecular properties](result/molecular_properties.png)
+![Lipinski analysis](result/lipinski_analysis.png)
+![Compound distribution](result/compound_distribution.png)
 
 ## Expected Outcomes
 
 - A curated chemical compound dataset
 - A molecular descriptor analysis table
-- Drug-likeness screening results
+- Drug-likeness screening result
 - Molecular property visualisations
 - A final filtered compound library in CSV and SDF formats
 - A reproducible cheminformatics workflow
