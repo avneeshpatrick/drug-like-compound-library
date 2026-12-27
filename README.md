@@ -78,7 +78,7 @@ drug-like-compound-library/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/drug-like-compound-library.git
+   git clone https://github.com/avneeshpatrick/drug-like-compound-library.git
    cd drug-like-compound-library
    ```
 2. Install dependencies:
@@ -91,9 +91,9 @@ drug-like-compound-library/
 
 | Stage | Number of compounds |
 |-------|--------------------|
-| Raw compounds retrieved | *(add number)* |
-| After cleaning and de-duplication | *(add number)* |
-| Passing Lipinski filter | *(add number)* |
+| Raw compounds retrieved | 320 |
+| After cleaning and de-duplication | 306  |
+| Passing Lipinski filter | 292 |
 
 ![Molecular properties](results/molecular_properties.png)
 ![Lipinski analysis](results/lipinski_analysis.png)
